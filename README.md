@@ -1,6 +1,6 @@
 # Hi, I'm Oleksandr 👋
 
-**Computer Programming & Analysis student** at Niagara College, Canada — building full-stack apps, automating things, and learning something new every day.
+New Grad **Computer Programming & Analysis student** at Niagara College, Canada — building full-stack apps, automating things, and learning something new every day.
 
 ## 🛠 Tech I work with
 
