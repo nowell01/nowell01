@@ -17,7 +17,7 @@ New Grad **Computer Programming & Analysis student** at Niagara College, Canada 
 
 ## 🚀 Featured Project
 
-### [CryptoScan](https://github.com/nowell01/CryptoScan)
+### [CryptoScan - Liquidity Watchdog](https://github.com/nowell01/CryptoScan)
 Real-time crypto arbitrage detection platform monitoring **21 trading pairs** across **7 exchanges** (Binance, Coinbase, KuCoin, Bybit, OKX, PancakeSwap, Hyperliquid).
 
 - **ASP.NET Core (.NET 10)** backend with background price polling every 5 minutes
